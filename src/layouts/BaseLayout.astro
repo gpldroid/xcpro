@@ -25,6 +25,7 @@ const moreItems = [
     <meta name="theme-color" content="#f6f8fc" />
     <meta name="description" content={description} />
     <meta name="robots" content={noindex ? 'noindex,nofollow' : 'index,follow,max-image-preview:large'} />
+    <meta name="google-adsense-account" content="ca-pub-9376381905722589" />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="manifest" href="/manifest.webmanifest" />
@@ -41,6 +42,7 @@ const moreItems = [
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content="https://xconvert.pro/og-image.svg" />
     <slot name="head" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9376381905722589" crossorigin="anonymous"></script>
     <script is:inline>
       try {
         const savedTheme = localStorage.getItem('xconvert-theme');
