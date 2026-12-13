@@ -20,6 +20,7 @@ jobs:
       image: mcr.microsoft.com/playwright:v1.65.0-noble
     permissions:
       contents: read
+      pages: write
     steps:
       - name: Check out repository
         uses: actions/checkout@v5
@@ -43,8 +44,10 @@ jobs:
       - name: Run browser tests
         run: npx playwright test
 
-      - name: Configure GitHub Pages
+      - name: Enable and configure GitHub Pages for Actions deployment
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: Upload built website
         uses: actions/upload-pages-artifact@v4
